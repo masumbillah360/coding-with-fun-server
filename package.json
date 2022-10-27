@@ -4,7 +4,7 @@
   "description": "fun-coding server side making by express JS",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon start",
+    "start": "node init && nodemon start",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "masum billah",
